@@ -1,0 +1,45 @@
+{
+  "info": {
+    "name": "LinkedIn Profile Searcher API",
+    "description": "Collection for testing Alumni LinkedIn Profile Searcher endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Search Alumni Profiles",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"university\": \"MIT\",\n  \"designation\": \"Software Engineer\",\n  \"passoutYear\": 2020\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/alumni/search",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "alumni", "search"]
+        }
+      }
+    },
+    {
+      "name": "Get All Alumni",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/alumni/all",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "alumni", "all"]
+        }
+      }
+    }
+  ]
+}

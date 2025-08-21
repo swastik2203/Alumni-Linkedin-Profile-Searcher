@@ -1,0 +1,4 @@
+com/linkedin/profilesearcher/integration/ApplicationIntegrationTest.class
+com/linkedin/profilesearcher/controller/AlumniControllerTest.class
+com/linkedin/profilesearcher/service/PhantomBusterServiceTest.class
+com/linkedin/profilesearcher/service/AlumniServiceTest.class
